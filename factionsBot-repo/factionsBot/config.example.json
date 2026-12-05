@@ -1,0 +1,7 @@
+{
+  "username": "YourMinecraftName",
+  "password": "your-ingame-login-password",
+  "serverip": "play.pika-network.net",
+  "botToken": "YOUR_DISCORD_BOT_TOKEN",
+  "prefix": "!"
+}
